@@ -1,3 +1,39 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/transport-fever-3/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a)
+
+# Transport Fever 3 - Mod Menu & Cheat Engine Table (.CT)
+
+Native Lua mods: Dispatcher Console + Map Builder + free Lite + All Eras (1850-2050) for Windows, Steam Deck, and macOS, plus 5-script .CT table.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- Dispatcher Console Full (Early Access): treasury up to +$1B, free construction, 1x-5x fleet stats (0 dB), live city & Map Builder tools, 1x-10x industries, and mini-HUD
+- Free Dispatcher Console Lite + All Eras (1850-2050): +$1M/+$10M cash, loan payoff, spending freeze, $50M floor, 1x-8x speed, date freeze, lighting, camera, and all vehicles
+- Cheat Engine .CT table: 5 AOB scripts for treasury, spending freeze, 8x game speed, and calendar freeze (Windows)
+
+## Install
+
+1. Native mods (Windows / Steam Deck / macOS): extract TransportFever3-Lite-RU-v1.0.zip (free Lite + All Eras) or TransportFever3-Trainer-RU-v1.0.zip (Full) into mods/release next to TransportFever3.exe.
+2. In-game, open Free Game or Load Game -> Add Mods and enable the modules you want.
+3. Once the map loads, click the console button on the top bar to open Dispatcher Console or Lite (press ESC to close).
+4. Cheat Engine .CT table: open TransportFever3_RU_v1.0.CT in Cheat Engine 7.5+, attach to TransportFever3.exe while unpaused, and enable scripts one by one (no Ctrl+A).
+
+VirusTotal: [TransportFever3-Trainer-RU-v1.0.zip - 0/65](https://www.virustotal.com/gui/file/4ce44497c7217cb31331bebf69ee40aec5fd07591c90649bb34736b991384afc) · [TransportFever3-Lite-RU-v1.0.zip - 0/62](https://www.virustotal.com/gui/file/25f6ef0ad86b2cda2ca861f4b7f2cdefa37003ba84880f80d8446ab4b02428a7) · [TransportFever3-CheatTable-RU-v1.0.zip - 0/64](https://www.virustotal.com/gui/file/ad6343c7f4fff0412c2b23fa2f4ea8a84023fc50bffd38ff9c7f305a84682c95) · [TransportFever3_RU_v1.0.CT - 0/59](https://www.virustotal.com/gui/file/d01dd81d80578fc5291570f6eabd1dc801818cee5cbb288ec1fcaf07f59d9f45)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/transport-fever-3/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 [Видео-демо и файлы на сайте](https://neoru-droid.github.io/games/transport-fever-3/) · [Telegram @neoru_droid](https://t.me/neoru_droid) · [Boosty](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a)
 
 # Transport Fever 3 - «Пульт диспетчера», «Все эпохи» и таблица Cheat Engine
