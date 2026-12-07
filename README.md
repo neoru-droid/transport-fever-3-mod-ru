@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/transport-fever-3/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/transport-fever-3/)
 
 # Transport Fever 3 - Mod Menu & Cheat Engine Table (.CT)
 
 Native Lua mods: Dispatcher Console, Map Builder, and All Eras (1850-2050) for Windows, Steam Deck, and macOS, plus 5-script .CT table.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/transport-fever-3/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/transport-fever-3-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a)
 
 Interface: EN / RU
 
@@ -15,7 +19,7 @@ Interface: EN / RU
 
 ## Install
 
-1. Native mods (Windows / Steam Deck / macOS): extract `TransportFever3-Trainer-RU-v1.1.zip` into `mods/release` next to `TransportFever3.exe`.
+1. Lua mods (Windows / Steam Deck / macOS): extract `TransportFever3-Trainer-RU-v1.1.zip` into `mods/release` next to `TransportFever3.exe`.
 2. In-game, open Free Game or Load Game -> Add Mods and enable `neoru_tf3_dispatcher_1` and `neoru_tf3_all_eras_1`.
 3. Once the map loads, click the Console / Пульт button on the top bar and switch `EN / RU` anytime in the header (press `ESC` to close).
 4. Cheat Engine .CT table: open `TransportFever3_RU_v1.1.CT` in Cheat Engine 7.5+, attach to `TransportFever3.exe` while unpaused, and enable scripts one by one (no `Ctrl+A`).
@@ -26,7 +30,6 @@ VirusTotal: [TransportFever3-Trainer-RU-v1.1.zip - 0/65](https://www.virustotal.
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/transport-fever-3/)
 - [Boosty (downloads & optional support)](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a)
-- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
@@ -34,17 +37,21 @@ VirusTotal: [TransportFever3-Trainer-RU-v1.1.zip - 0/65](https://www.virustotal.
 
 <a id="user-content-ru"></a>
 
-[Видео-демо и файлы на сайте](https://neoru-droid.github.io/games/transport-fever-3/) · [Telegram @neoru_droid](https://t.me/neoru_droid) · [Boosty](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a)
-
 # Transport Fever 3 - «Пульт диспетчера», «Все эпохи» и таблица Cheat Engine
 
 Набор для одиночной игры **Transport Fever 3** `v1.1` (проверено на `Build 40444`, Windows / Steam Deck / Linux / macOS, встроенный переключатель языка в шапке окна):
+
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/transport-fever-3/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/transport-fever-3-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Transport Fever 3 - Пульт диспетчера](docs/screenshots/cover_wide.png)
 
 ## Скачать
 
-- **Полный нативный Lua-пакет (`TransportFever3-Trainer-RU-v1.1.zip`: «Пульт диспетчера» + «Конструктор карты на лету» + «Все эпохи 1850-2050», Windows / Steam Deck / Linux / macOS)** и **Таблица Cheat Engine (`TransportFever3_RU_v1.1.CT`, `TransportFever3-CheatTable-RU-v1.1.zip`)** - открыты в [GitHub Releases v1.1.0](https://github.com/neoru-droid/transport-fever-3-mod-ru/releases/tag/v1.1.0) и на [Boosty](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a).
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/transport-fever-3/)**
+- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/transport-fever-3-mod-ru/releases/latest)
+- Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Что внутри
 
