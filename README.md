@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/transport-fever-3/)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.com/en/games/transport-fever-3/)
 
 # Transport Fever 3 - Mod Menu & Cheat Engine Table (.CT)
 
 Native Lua mods: Dispatcher Console, Map Builder, and All Eras (1850-2050) for Windows, Steam Deck, and macOS, plus 5-script .CT table.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/transport-fever-3/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/en/games/transport-fever-3/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/transport-fever-3-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a)
 
@@ -28,9 +28,9 @@ VirusTotal: [TransportFever3-Trainer-RU-v1.1.zip - 0/65](https://www.virustotal.
 
 ## Links
 
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/transport-fever-3/)
+- [English Showcase (demo & screenshots)](https://neoru-droid.com/en/games/transport-fever-3/)
 - [Boosty (downloads & optional support)](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a)
-- [All games catalog](https://neoru-droid.github.io/en/)
+- [All games catalog](https://neoru-droid.com/en/)
 <!-- NEORU_EN_END -->
 
 ---
@@ -41,7 +41,7 @@ VirusTotal: [TransportFever3-Trainer-RU-v1.1.zip - 0/65](https://www.virustotal.
 
 Набор для одиночной игры **Transport Fever 3** `v1.1` (проверено на `Build 40444`, Windows / Steam Deck / Linux / macOS, встроенный переключатель языка в шапке окна):
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/transport-fever-3/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/transport-fever-3/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/transport-fever-3-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -49,7 +49,7 @@ VirusTotal: [TransportFever3-Trainer-RU-v1.1.zip - 0/65](https://www.virustotal.
 
 ## Скачать
 
-- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/transport-fever-3/)**
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.com/games/transport-fever-3/)**
 - Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/transport-fever-3-mod-ru/releases/latest)
 - Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -84,7 +84,7 @@ VirusTotal: [TransportFever3-Trainer-RU-v1.1.zip - 0/65](https://www.virustotal.
 
 ## Ссылки
 
-- Страница игры с видео-демо и инструкцией: https://neoru-droid.github.io/games/transport-fever-3/
+- Страница игры с видео-демо и инструкцией: https://neoru-droid.com/games/transport-fever-3/
 - Страница игры и добровольная поддержка на Boosty: https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a
-- Все переводы и моды с поиском: https://neoru-droid.github.io/
+- Все переводы и моды с поиском: https://neoru-droid.com/
 - Telegram (анонсы и фиксы под патчи): https://t.me/neoru_droid
